@@ -1,0 +1,146 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+
+}
+.main{
+    width: 100%;
+    display: flex;
+
+}
+.master-1{
+    width: 57%;
+    height: 95vh;
+    background-color: black;
+    color: white;
+    
+}
+
+.master-1 img{
+    width: 13%;
+    height: 16vh;
+    margin-top: 30px;
+    margin-left: 40px;
+
+}
+.hero{
+    width: 100%;
+    /* background-color: aliceblue; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.hero h4{
+    font-size: 40px;
+    width: 70%;
+    text-align: center;
+    
+}
+.hero img{
+    width: 50%;
+    height: 50vh;
+    margin-top: 10px;
+   
+}
+
+.master-2{
+    border: solid gray 1px;
+    width: 43%;
+    height: 95vh;
+    background-color: rgb(26, 25, 25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.master-2 h3{
+    margin-left: -360px;
+    margin-top: 20px;
+    color: white;
+}
+
+
+input{
+    background-color:rgb(26, 25, 25) ;
+    width: 80%;
+    margin-top: 20px;
+    padding: 18px;
+    border: solid white 1px;
+    border-radius: 12px;
+    font-size: 16px;
+    color: white;
+}
+button{
+    background-color:rgb(26, 25, 25);
+    width: 80%;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 10px;
+}
+
+#btn1{
+    background-color: rgb(7, 91, 236);
+    color: white;
+    border: none;
+}
+#btn1:hover{
+    background-color: blue;
+}
+
+#btn2{
+    color: white;
+    background-color: rgb(26, 25, 25);
+    border: none;
+    
+}
+#btn2:hover{
+    background-color:rgb(63, 62, 62);
+
+}
+#btn3{
+ margin-top: 50px;
+ border: solid white 1px;
+ color: white;
+}
+
+#btn3:hover{
+    background-color: rgb(63, 62, 62);
+}
+#btn4{
+    margin-top: 20px;
+    border: solid blue 1px;
+    background-color: rgb(26, 25, 25);
+    color: rgb(100, 115, 251);
+}
+#btn4:hover{
+    background-color: rgb(63, 62, 62);
+}
+
+#logo{
+    margin-top: 25px;
+    width: 13%;
+    height: 7vh;
+}
+
+.Main-2{
+    width: 100%;
+    background-color: black;
+ font-size: 14px;
+    color: white;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+ 
+}
+.Main-2 p{
+    margin-top: 15px;
+}
